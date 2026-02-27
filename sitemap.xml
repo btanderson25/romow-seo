@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- ============================================================
+       ROMOW.CO — Primary Domain
+       ============================================================ -->
+  <url>
+    <loc>https://romow.co/</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- ============================================================
+       Robot Mower Beginners Hub
+       ============================================================ -->
+  <url>
+    <loc>https://robot-mower-beginners.romow.co/</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ============================================================
+       Blog / Content Hub
+       ============================================================ -->
+  <url>
+    <loc>https://blog.romow.co/</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ============================================================
+       Lawn Freedom Score Calculator
+       ============================================================ -->
+  <url>
+    <loc>https://freedom.romow.co/</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- ============================================================
+       Lead Magnets / Free Resources
+       ============================================================ -->
+  <url>
+    <loc>https://mowing-calendar-checklist.romow.co/</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://state-of-ai-and-robot-mowers.romow.co/</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>
